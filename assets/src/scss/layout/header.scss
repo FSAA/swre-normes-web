@@ -5,53 +5,51 @@
 // Import abstracts
 @import "../abstracts/_abstracts.scss";
 
-.#{$prefix}header {
-  .mobile-menu-open.university {
-    padding-top: 5.625em;
-  }
+.mobile-menu-open.university {
+  padding-top: 5.625em;
+}
 
-  .mobile-menu-open.unit {
-    padding-top: 7.625em;
-  }
+.mobile-menu-open.unit {
+  padding-top: 7.625em;
+}
 
-  .mobile-menu-open.unit-with-submenu {
-    padding-top: 9.875em;
-  }
+.mobile-menu-open.unit-with-submenu {
+  padding-top: 9.875em;
+}
 
-  .mobile-menu-open {
-    overflow: hidden;
-    padding-right: 1em;
+.mobile-menu-open {
+  overflow: hidden;
+  padding-right: 1em;
 
-    .#{$prefix}header {
-      background-color: $color-black;
-      height: calc(var(--vh, 1vh) * 100);
-      left: 0;
-      overflow-y: scroll;
-      position: fixed;
-      top: 0;
-      @include z-index("absolute-top");
+  .#{$prefix}header {
+    background-color: $color-black;
+    height: calc(var(--vh, 1vh) * 100);
+    left: 0;
+    overflow-y: scroll;
+    position: fixed;
+    top: 0;
+    @include z-index("absolute-top");
 
-      // Extremely important animation fix when mobile menu overflows
-      transition-delay: 0.4s;
-      transition-property: background-color;
+    // Extremely important animation fix when mobile menu overflows
+    transition-delay: 0.4s;
+    transition-property: background-color;
 
-      &:after {
-        width: 100%;
+    &:after {
+      width: 100%;
+    }
+
+    a.header-title,
+    a.header-university-link,
+    a.header-unit-link {
+      color: $color-white;
+
+      &:focus {
+        outline-color: $color-white;
       }
+    }
 
-      a.header-title,
-      a.header-university-link,
-      a.header-unit-link {
-        color: $color-white;
-
-        &:focus {
-          outline-color: $color-white;
-        }
-      }
-
-      .university-logo-fill {
-        fill: $color-white;
-      }
+    .university-logo-fill {
+      fill: $color-white;
     }
 
     .header-main-utilities-action {
@@ -396,16 +394,18 @@
       display: block;
     }
   }
+}
 
-  .mobile-menu-open {
-    .header-search {
-      &:not(.open).remove {
-        animation: none;
-        display: none;
-      }
+.mobile-menu-open {
+  .header-search {
+    &:not(.open).remove {
+      animation: none;
+      display: none;
     }
   }
+}
 
+.#{$prefix}header {
   .header-search-container {
     padding-bottom: 1.5em;
     padding-top: 1.5em;
@@ -855,15 +855,13 @@
   .header-top-brand .#{$prefix}divider {
     transition: border-left 0.5s ease;
   }
-}
+
 
 @if $always-force-mobile-menu {
   // Never compile styles to reset menu to desktop mode
 } @else {
   // Compile styles to reset menu to desktop mode when body does not have "always-force-mobile-menu" class
   @media (min-width: 1280px) {
-
-    .#{$prefix}header {
       // Main desktop layout, when mobile menu was open
       .mobile-menu-open:not(.always-force-mobile-menu) {
         overflow: initial;
