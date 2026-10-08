@@ -590,15 +590,16 @@
     // }
   }
 
-  .header-secure-area-list,
-  .header-language-switcher-list {
-    background-color: $color-black;
-    color: $color-white;
-    position: absolute;
-    right: 0;
-    top: 100%;
-    white-space: nowrap;
-  }
+.header-secure-area-list,
+.header-language-switcher-list {
+  background-color: $color-black;
+  color: $color-white;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  white-space: nowrap;
+  z-index: 11;
+}
 
   .header-secure-area-list {
     padding: 2px;

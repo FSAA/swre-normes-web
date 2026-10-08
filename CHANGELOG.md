@@ -1,6 +1,21 @@
 # Changelog #
 Changelog du projet des **Normes Web pour les sites de l'Université Laval**
 
+## [v1.5.1] - 2026-10-08
+* Correctif sur le fond de couleur dans le menu de sélection des langues
+
+## [v1.5] - 2026-09-29
+* Mise à jour des visuels pour le 175e de l'Université
+* Ajouter de l'espacement entre les liens du pied de page afin que ceux-ci soient accessibles
+* Correctif sur le lien de l'adresse dans le pied de page
+* Ajout des mixins pour les listes ordonnées et non ordonnées
+* Correction des listes ordonnées pour que l'on voit la position de l'élément au lieu d'une puce
+* Ajout des nouvelles teintes de couleurs de l'identité visuelle de l'Université Laval
+
+## [v1.4.1] - 2025-07-09
+### Changements visuels
+* Ajout de l'effet survol sur les liens
+
 ## [v1.4] - 2025-06-26
 ### Changements visuels
 * Changements importants des styles de titre, d'espacement, de hauteur de ligne et des hyperliens
