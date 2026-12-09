@@ -940,123 +940,120 @@ body.university {
   .header-top-brand .#{$prefix}divider {
     transition: border-left 0.5s ease;
   }
-
+}
 
 @if $always-force-mobile-menu {
   // Never compile styles to reset menu to desktop mode
 } @else {
   // Compile styles to reset menu to desktop mode when body does not have "always-force-mobile-menu" class
   @media (min-width: 1280px) {
-      // Main desktop layout, when mobile menu was open
-      .mobile-menu-open:not(.always-force-mobile-menu) {
-        overflow: initial;
+    // Main desktop layout, when mobile menu was open
+    .mobile-menu-open:not(.always-force-mobile-menu) {
+      overflow: initial;
 
-        &.unit,
-        &.unit-with-submenu,
-        &.university {
-          padding-top: 0;
-          padding-right: 0;
+      &.unit,
+      &.unit-with-submenu,
+      &.university {
+        padding-top: 0;
+        padding-right: 0;
+      }
+
+      .#{$prefix}header {
+        background-color: $color-white;
+        height: initial;
+        left: initial;
+        overflow-y: initial;
+        position: relative;
+        top: initial;
+        transition-delay: initial;
+
+        &:after {
+          display: none;
         }
 
-        .#{$prefix}header {
-          background-color: $color-white;
-          height: initial;
-          left: initial;
-          overflow-y: initial;
-          position: relative;
-          top: initial;
-          transition-delay: initial;
-
-          &:after {
-            display: none;
-          }
-
-          .university-logo-fill {
-            fill: $color-black;
-            transition: none;
-          }
-
-          a.header-title,
-          a.header-university-link,
-          a.header-unit-link {
-            color: unset;
-
-            &:focus {
-              outline-color: $color-black;
-            }
-          }
+        .university-logo-fill {
+          fill: $color-black;
+          transition: none;
         }
 
-        .header-main-utilities-action {
+        a.header-title,
+        a.header-university-link,
+        a.header-unit-link {
+          color: unset;
+
+          &:focus {
+            outline-color: $color-black;
+          }
+        }
+      }
+
+      .header-main-utilities-action {
+        svg {
+          fill: $color-black;
+        }
+        &:hover,
+        &:active,
+        &:focus {
+          background-color: $color-black;
           svg {
-            fill: $color-black;
-          }
-          &:hover,
-          &:active,
-          &:focus {
-            background-color: $color-black;
-            svg {
-              fill: $color-white;
-            }
-          }
-          &:focus {
-            outline-color: $color-white;
+            fill: $color-white;
           }
         }
+        &:focus {
+          outline-color: $color-white;
+        }
+      }
 
-        .header-top-brand .#{$prefix}divider {
-          border-left: 1px solid $color-black;
-        }
+      .header-top-brand .#{$prefix}divider {
+        border-left: 1px solid $color-black;
       }
     }
 
     body:not(.always-force-mobile-menu) {
-
-      .#{$prefix}header {
-        // Hide mobile-only elements
-        .header-menu-trigger {
-          .nav-mobile-icon {
-            opacity: 0;
-            transform: rotate(-180deg);
-            transform-origin: 50% 50%;
-          }
+      // Hide mobile-only elements
+      .header-menu-trigger {
+        .nav-mobile-icon {
+          opacity: 0;
+          transform: rotate(-180deg);
+          transform-origin: 50% 50%;
         }
+      }
 
-        .header-menu-trigger,
-        .header-mobile-menu.open {
-          display: none;
-        }
+      .header-menu-trigger,
+      .header-mobile-menu.open {
+        display: none;
+      }
 
-        // Show main UI elements
-        .header-top {
-          justify-content: flex-end;
-        }
+      // Show main UI elements
+      .header-top {
+        justify-content: flex-end;
+      }
 
-        .header-top-meta,
-        .header-main-nav,
-        .header-secondary-nav,
-        .header-language-switcher {
-          display: block;
-        }
+      .header-top-meta,
+      .header-main-nav,
+      .header-secondary-nav,
+      .header-language-switcher {
+        display: block;
+      }
 
-        .header-main-brand {
-          flex: 0 0 auto;
-        }
+      .header-main-brand {
+        flex: 0 0 auto;
+      }
 
-        .header-main-nav {
-          a.menu-link {
-            &:focus {
-              outline-color: $color-black;
-              outline-offset: 3px;
-              outline-style: solid;
-              outline-width: 1px;
-            }
+      .header-main-nav {
+        a.menu-link {
+          &:focus {
+            outline-color: $color-black;
+            outline-offset: 3px;
+            outline-style: solid;
+            outline-width: 1px;
           }
         }
       }
     }
   }
 }
+
 
 @if $header-container-type == "stretched" {
   @media (min-width: 1280px) {
